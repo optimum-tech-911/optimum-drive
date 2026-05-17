@@ -1,0 +1,5 @@
+{
+  "name": "Optimum Drive",
+  "description": "Private driver and premium transfer service for Nice, Monaco, Cannes, and the French Riviera. Includes multilingual support, fare-driven booking calculator, and public launch SEO basics.",
+  "requestFramePermissions": ["geolocation"]
+}

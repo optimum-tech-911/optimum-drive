@@ -1,0 +1,63 @@
+# Optimum Drive
+
+Optimum Drive est un service de chauffeur prive et de transferts premium centre sur Nice, Monaco, Cannes et les principaux trajets de la Cote d’Azur. Le site public couvre les pages commerciales locales, les transferts aeroport Nice Cote d’Azur, les routes a forte intention et un blog editorial lie aux usages premium, business et sejour sur la Riviera.
+
+## Faits essentiels
+
+- Chauffeur prive premium sur la Cote d’Azur
+- Transferts aeroport depuis l’aeroport Nice Cote d’Azur
+- Zones publiques prioritaires: Nice, Monaco, Cannes
+- Zones secondaires visibles: Antibes, Saint-Tropez, Saint-Jean-Cap-Ferrat
+- Trajets publics dedies: Nice Monaco, Nice Cannes, Aeroport Nice vers Nice, Monaco et Cannes
+- Reservation centralisee sur `/book`
+
+## Pages importantes
+
+- [Accueil](https://drive.optimutech.fr/)
+- [Services](https://drive.optimutech.fr/services)
+- [Premium](https://drive.optimutech.fr/premium)
+- [Reservation](https://drive.optimutech.fr/book)
+- [Contact](https://drive.optimutech.fr/contact)
+- [A propos](https://drive.optimutech.fr/about)
+- [Blog](https://drive.optimutech.fr/blog)
+
+## Pages locales
+
+- [Chauffeur prive Nice](https://drive.optimutech.fr/chauffeur-prive/nice)
+- [Chauffeur prive Monaco](https://drive.optimutech.fr/chauffeur-prive/monaco)
+- [Chauffeur prive Cannes](https://drive.optimutech.fr/chauffeur-prive/cannes)
+- [Chauffeur prive Antibes](https://drive.optimutech.fr/chauffeur-prive/antibes)
+- [Chauffeur prive Saint-Tropez](https://drive.optimutech.fr/chauffeur-prive/saint-tropez)
+- [Chauffeur prive Saint-Jean-Cap-Ferrat](https://drive.optimutech.fr/chauffeur-prive/cap-ferrat)
+
+## Pages transferts aeroport
+
+- [Hub Aeroport Nice Cote d’Azur](https://drive.optimutech.fr/transfert-aeroport/nice-cote-dazur)
+- [Aeroport Nice vers Nice](https://drive.optimutech.fr/transfert-aeroport/nice-cote-dazur/nice)
+- [Aeroport Nice vers Monaco](https://drive.optimutech.fr/transfert-aeroport/nice-cote-dazur/monaco)
+- [Aeroport Nice vers Cannes](https://drive.optimutech.fr/transfert-aeroport/nice-cote-dazur/cannes)
+
+## Routes et reservation
+
+- [Trajet Nice Monaco](https://drive.optimutech.fr/trajet/nice-monaco)
+- [Trajet Nice Cannes](https://drive.optimutech.fr/trajet/nice-cannes)
+- [Reserver un trajet](https://drive.optimutech.fr/book)
+
+## Ressources editoriales
+
+- [Chauffeur prive a Nice : quand mieux anticiper ?](https://drive.optimutech.fr/blog/chauffeur-prive-nice-course-improvisee)
+- [Transfert aeroport Nice Monaco : mieux arriver](https://drive.optimutech.fr/blog/transfert-aeroport-nice-monaco-organiser-arrivee)
+- [Transfert aeroport Nice Cannes : bien preparer](https://drive.optimutech.fr/blog/transfert-aeroport-nice-cannes-ce-quil-faut-prevoir)
+- [Chauffeur prive a Cannes : sejour, hotel, evenement](https://drive.optimutech.fr/blog/chauffeur-prive-cannes-sejours-hotels-evenements)
+- [Chauffeur prive a Monaco : mieux anticiper ses trajets](https://drive.optimutech.fr/blog/chauffeur-prive-monaco-anticiper-deplacements)
+- [Uber, taxi ou chauffeur prive a Nice : que choisir ?](https://drive.optimutech.fr/blog/uber-taxi-chauffeur-prive-nice-quelle-option-choisir)
+- [Deplacement professionnel a Monaco ou Nice : mieux se deplacer](https://drive.optimutech.fr/blog/deplacement-professionnel-monaco-nice-transport-prive-organise)
+- [Hotel, villa, gare, aeroport : quels transferts prevoir ?](https://drive.optimutech.fr/blog/hotel-villa-gare-aeroport-transferts-prives-riviera)
+
+## Couverture editoriale
+
+- Chauffeur prive a Nice, Cannes et Monaco
+- Transferts aeroport Nice vers Monaco et Cannes
+- Alternatives a Uber ou au taxi selon le contexte du trajet
+- Deplacements professionnels sur Nice et Monaco
+- Hotels, villas, evenements et voyages premium sur la Riviera
